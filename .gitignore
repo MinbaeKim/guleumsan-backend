@@ -1,28 +1,65 @@
+######################################
+# 🚀 Guleum Backend .gitignore
+######################################
+
+### Java / Maven / Spring ###
 HELP.md
 target/
+*.iml
+.idea/
+.classpath
+.project
+.settings/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-####  Guleum Settings  ####
-*.exe
+# Spring-specific
+*.war
+*.ear
+*.jar
+BOOT-INF/
+META-INF/
+application-*.yml
+application-*.properties
+src/main/resources/application.yml
+src/main/resources/application.properties
 
-### STS ###
+#### 🧩 Guleum Custom Settings ####
+*.exe
+*.bat
+*.cmd
+
+######################################
+### Node / Vite / React (mixed env) ###
+######################################
+# Node artifacts (for frontend subprojects)
+node_modules/
+dist/
+.vite/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+package.json
+vite.config.*
+.env
+.env.*
+!.env.example
+
+######################################
+### IDEs & Tools ###
+######################################
+# STS / Eclipse
 .apt_generated
-.classpath
 .factorypath
-.project
-.settings
 .springBeans
 .sts4-cache
 
-### IntelliJ IDEA ###
-.idea
+# IntelliJ IDEA
 *.iws
-*.iml
 *.ipr
 
-### NetBeans ###
+# NetBeans
 /nbproject/private/
 /nbbuild/
 /dist/
@@ -32,31 +69,25 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
+# VS Code
 .vscode/
 
-# Node / Vite / React
-# Node (루트에는 혹시 생겨도 커밋 방지)
-package-lock.json
-package.json
-node_modules/
-dist/
-.vite/
-.vscode/
-
-# Logs
+######################################
+### Logs & OS ###
+######################################
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-
-# Java / Maven / Spring
-target/
-*.iml
-.idea/
-.classpath
-.project
-.settings/
-
-# OS
+pnpm-debug.log*
+lerna-debug.log*
 .DS_Store
 Thumbs.db
+
+######################################
+### Coverage / Reports ###
+######################################
+coverage/
+reports/
+test-output/
